@@ -1,0 +1,31 @@
+html{
+    background-image: url("windows-xp-3840x2160-17062.jpg");
+    background-size: 100%;  
+}
+
+h1{
+    font-size: xxx-large;
+    text-align: center;
+    text-decoration: underline;
+    color: rgb(8, 82, 26);
+}
+
+img{
+    transition: transform 0.2s;
+}
+
+img:hover{
+    transform: scale(1.10);
+}
+
+.premier_grp_images{
+    position: relative;
+    margin-left: 15%;
+    margin-top: 4%;
+}
+
+.deuxieme_grp_images{
+    position: absolute;
+    margin-left: 14.5%;
+    margin-top: 5%;
+}
